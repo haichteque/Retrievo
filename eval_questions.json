@@ -1,0 +1,97 @@
+[
+  {
+    "q": "What are the stages of the AI evolution roadmap and what limitation does symbolic AI have?",
+    "relevant": [
+      {"source": "Physical AI.pdf", "page": 4},
+      {"source": "Physical AI.pdf", "page": 5}
+    ]
+  },
+  {
+    "q": "How do hard-constraint approaches embed physical laws into neural network architectures?",
+    "relevant": [
+      {"source": "Physical AI.pdf", "page": 6}
+    ]
+  },
+  {
+    "q": "How can humanoid robots learn from human teleoperation, for example with H2O?",
+    "relevant": [
+      {"source": "Physical AI.pdf", "page": 9}
+    ]
+  },
+  {
+    "q": "What techniques are used for sim-to-real transfer of robot policies?",
+    "relevant": [
+      {"source": "Physical AI.pdf", "page": 9},
+      {"source": "Physical AI.pdf", "page": 10}
+    ]
+  },
+  {
+    "q": "What is the difference between NVIDIA Cosmos and the Newton physics engine?",
+    "relevant": [
+      {"source": "Physical AI.pdf", "page": 11}
+    ]
+  },
+  {
+    "q": "Which benchmarks are used to evaluate physical reasoning, such as PAI-Bench and PhysicsIQ?",
+    "relevant": [
+      {"source": "Physical AI.pdf", "page": 11},
+      {"source": "Physical AI.pdf", "page": 12}
+    ]
+  },
+  {
+    "q": "How is an LLM agent defined and what components make up its structure?",
+    "relevant": [
+      {"source": "LLM Agent Security.pdf", "page": 5},
+      {"source": "LLM Agent Security.pdf", "page": 6}
+    ]
+  },
+  {
+    "q": "What is catastrophic forgetting in LLM agents and why does it happen during fine-tuning?",
+    "relevant": [
+      {"source": "LLM Agent Security.pdf", "page": 10},
+      {"source": "LLM Agent Security.pdf", "page": 11}
+    ]
+  },
+  {
+    "q": "What are jailbreaking attacks on LLM agents and how do they bypass safety filters?",
+    "relevant": [
+      {"source": "LLM Agent Security.pdf", "page": 12},
+      {"source": "LLM Agent Security.pdf", "page": 13},
+      {"source": "LLM Agent Security.pdf", "page": 14}
+    ]
+  },
+  {
+    "q": "What is knowledge poisoning and how do attackers use it against LLM agents?",
+    "relevant": [
+      {"source": "LLM Agent Security.pdf", "page": 14},
+      {"source": "LLM Agent Security.pdf", "page": 15},
+      {"source": "LLM Agent Security.pdf", "page": 16}
+    ]
+  },
+  {
+    "q": "How does goal prioritization defend LLMs against jailbreak attempts?",
+    "relevant": [
+      {"source": "LLM Agent Security.pdf", "page": 23},
+      {"source": "LLM Agent Security.pdf", "page": 24}
+    ]
+  },
+  {
+    "q": "What are Codeware, Neuralware, Promptware, and Agentware in the evolution of software generations?",
+    "relevant": [
+      {"source": "Rethinking software engineering in the era of foundation models.pdf", "page": 2}
+    ]
+  },
+  {
+    "q": "How could AI and dataset Bills of Materials help with license compliance for FMware?",
+    "relevant": [
+      {"source": "Rethinking software engineering in the era of foundation models.pdf", "page": 8}
+    ]
+  },
+  {
+    "q": "What happened in the FMArts customer support case study with over 39 intents?",
+    "relevant": [
+      {"source": "Rethinking software engineering in the era of foundation models.pdf", "page": 13},
+      {"source": "Rethinking software engineering in the era of foundation models.pdf", "page": 14}
+    ]
+  }
+]

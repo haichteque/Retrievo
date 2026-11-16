@@ -1,0 +1,11 @@
+pypdfium2
+sentence-transformers
+chromadb
+openai
+python-dotenv
+streamlit
+ipykernel
+
+# Optional OCR fallback for scanned pages (also needs the Tesseract and Poppler binaries)
+# pytesseract
+# pdf2image
