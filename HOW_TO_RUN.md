@@ -1,4 +1,4 @@
-# How to run
+# How to run Retrievo
 
 A RAG app that answers questions about any PDFs you upload, with the document name and page cited in every answer.
 

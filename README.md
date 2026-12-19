@@ -1,6 +1,6 @@
 ![cover](demo/images/answer-with-sources.jpg)
 
-# 📚 PDF Q&A - Ask Questions About Any PDF, With Page Citations
+# 📚 Retrievo - Ask Questions About Any PDF, With Page Citations
 
 > A retrieval-augmented generation (RAG) app. Upload any PDFs, ask questions in plain language, and get answers that cite the document and page they came from. Off-topic questions are refused instead of guessed at.
 
@@ -58,7 +58,7 @@ See [HOW_TO_RUN.md](HOW_TO_RUN.md) for the step-by-step guide.
 
 ---
 
-## 💡 Why PDF Q&A?
+## 💡 Why Retrievo?
 
 Plain chat models answer from memory and can invent plausible-sounding facts. This app answers **only** from the documents you give it, and shows its evidence.
 

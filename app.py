@@ -7,8 +7,8 @@ import streamlit as st
 
 import rag_core as rc
 
-st.set_page_config(page_title="PDF Q&A", page_icon=None, layout="centered")
-st.title("PDF Q&A")
+st.set_page_config(page_title="Retrievo", page_icon=None, layout="centered")
+st.title("Retrievo")
 st.caption("Upload any PDFs, then ask questions. Every answer cites the document and page it came from.")
 
 
