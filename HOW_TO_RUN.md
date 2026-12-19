@@ -26,15 +26,7 @@ Copy the example file and edit it:
 copy .env.example .env            # macOS/Linux: cp .env.example .env
 ```
 
-Set these values in `.env`:
-
-```
-OPENROUTER_API_KEY=<your key>
-OPENROUTER_MODEL=openai/gpt-4o-mini
-EMBED_MODEL=sentence-transformers/all-MiniLM-L6-v2
-```
-
-`.env.example` sets `EMBED_MODEL=models/all-MiniLM-L6-v2`, which is a local folder that does not exist in a fresh clone. Use the Hugging Face id shown above, or the app will fail to load the embedding model.
+Set `OPENROUTER_API_KEY` to your key. The other values in `.env.example` (`OPENROUTER_MODEL`, `EMBED_MODEL`) work as they are.
 
 ## 3. Start the app
 
